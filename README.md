@@ -1,88 +1,94 @@
-🚗 Cars Dataset Analysis
+# Cars Engine Analysis
 
-📌 Overview
+### Automotive Data Analysis & Business Intelligence
 
-This project analyzes a dataset of cars to uncover insights about fuel efficiency, engine performance, and overall trends.
-The goal is to demonstrate skills in data cleaning, SQL querying, Python visualization, and Power BI dashboarding.
+Cars Engine Analysis is a data analytics project focused on exploring automotive specifications, engine characteristics, and fuel-efficiency patterns.
 
-🎯 Objectives
+Using Excel, Power Query, SQL, and Power BI, the project follows a structured analytical workflow from data preparation and querying to interactive reporting.
 
-- Clean and prepare the dataset for analysis (Excel / Power Query).
+## 1. Project Objectives
 
-- Use SQL to explore the data and answer analytical questions.
+- Explore automotive data and vehicle specifications.
+- Investigate fuel-efficiency patterns.
+- Examine relationships between engine characteristics and fuel consumption.
+- Compare manufacturers and vehicle categories.
+- Present analytical findings through interactive dashboards.
 
-- Create Python visualizations to highlight key insights.
+## 2. Technology Stack
 
-- Build an interactive Power BI dashboard for storytelling.
+| Technology | Application |
+|---|---|
+| Microsoft Excel | Data preparation and exploration |
+| Power Query | Data cleaning and transformation |
+| SQL | Data querying and analytical investigation |
+| Power BI | Interactive reporting and visualization |
 
-📊 Key Questions Answered
+## 3. Analytical Questions
 
-- What are the top 10 car manufacturers by average MPG?
+The analysis investigates questions such as:
 
-- How does horsepower relate to fuel efficiency (HP vs MPG)?
+- Which manufacturers have the highest average fuel efficiency?
+- How does horsepower relate to fuel efficiency?
+- How does the number of cylinders affect MPG?
+- How do fuel types compare in terms of efficiency?
+- Which vehicles have the strongest horsepower-to-MPG ratios?
+- How do engine size and horsepower relate to fuel consumption?
+- How has average MPG changed across model years?
 
-- What is the relationship between number of cylinders and MPG?
+## 4. Analytical Workflow
 
-- How do different fuel types perform in terms of efficiency?
+The project follows these stages:
 
-- What are the top 10 cars with the best horsepower-to-MPG ratio?
+1. Obtain the automotive dataset.
+2. Explore the dataset structure.
+3. Clean and prepare the data using Excel and Power Query.
+4. Perform analytical queries using SQL.
+5. Investigate relationships between vehicle and engine attributes.
+6. Build Power BI visualizations.
+7. Present findings through an interactive dashboard.
 
-- How does engine size and horsepower impact efficiency?
+## 5. Power BI Dashboard
 
-- How has average MPG changed over time (model years)?
+The project includes a three-page Power BI dashboard designed to explore automotive data from different analytical perspectives.
 
-🛠 Tools & Technologies
+The dashboard provides visual analysis of vehicle characteristics, engine specifications, and fuel-efficiency patterns.
 
-- Excel / Power Query → Data cleaning and preprocessing
+## 6. Repository Structure
 
-- SQL (MySQL / SQLite) → Data exploration and transformations
+```text
+cars-engine-analysis/
+│
+├── dashboard/       # Power BI dashboard files
+├── data/            # Dataset resources
+├── notebooks/       # Supporting analysis resources
+├── results/         # Analytical outputs
+├── scripts/         # Project scripts
+├── visuals/         # Charts and visual assets
+│
+└── README.md
+```
 
-- Python (Pandas, Matplotlib, Seaborn) → Custom visualizations
+## 7. Key Findings
 
-- Power BI → Interactive dashboard & storytelling
+The project investigates differences in fuel efficiency across manufacturers, engine configurations, horsepower levels, and model years.
 
-📌 Insights & Findings
+Specific findings should be interpreted alongside the corresponding analytical outputs and dashboard visualizations.
 
-- Manufacturers like Honda, Toyota, and Mazda consistently deliver higher fuel efficiency.
+## 8. Limitations
 
-- Cars with fewer cylinders (4-cylinder engines) achieve the best MPG.
+The analysis depends on the available dataset and the completeness of its vehicle specifications.
 
-- Horsepower and efficiency have an inverse relationship: higher horsepower generally means lower MPG.
+The findings describe patterns within the dataset and should not automatically be generalized to every vehicle or market.
 
-- Over time, average MPG has improved, showing industry progress in fuel efficiency.
+## 9. Future Improvements
 
-📷 Sample Visuals
+- Additional vehicle comparisons.
+- Expanded fuel-efficiency analysis.
+- More detailed manufacturer-level reporting.
+- Additional automotive performance indicators.
+- Expanded dashboard functionality.
 
-<img width="825" height="487" alt="q04_engine_size_vs_mpg" src="https://github.com/user-attachments/assets/cdfe9c79-17c6-4cfb-b22e-367ce35902de" />
-<img width="1066" height="608" alt="Dashboard_1" src="https://github.com/user-attachments/assets/e348b196-d44a-4356-a5b5-899815103ca6" />
-<img width="1073" height="609" alt="Dashboard_2" src="https://github.com/user-attachments/assets/51940790-12c5-4e81-a782-f73ecb7fae74" />
-<img width="822" height="487" alt="q07_cylinders_hp_vs_mpg" src="https://github.com/user-attachments/assets/9c9c5f86-4b5c-45c3-a5b8-a6e9030e8d24" />
+---
 
-🚀 How to Run the Project
-
-Clone the repository:
-
-git clone https://github.com/mk-1911/Cars-analysis.git
-
-
-Navigate into the project folder.
-
-Open the notebooks/ folder to view step-by-step analysis.
-
-Open the Power BI file (dashboard/cars_analysis.pbix) to explore the dashboard.
-
-📌 Next Steps
-
-- Extend analysis to include car prices (if dataset available).
-
-- Add predictive modeling using machine learning.
-
-- Compare regional differences in fuel efficiency.
-
-👤 Author
-
-Mohamed Khaled
-📧 mohamedkhaled506063@gmail.com
-
-🔗 LinkedIn: https://www.linkedin.com/in/mohamed-khaled-888661341/
- | GitHub: https://github.com/mk-1911/
+**Project:** Cars Engine Analysis  
+**Domain:** Data Analytics · SQL · Excel · Power BI · Automotive Data
